@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Score Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Student Score Tracker</h1>
+
+        <div class="input-section">
+            <input type="text" id="name" placeholder="Enter student name">
+            <input type="text" id="marks" placeholder="Enter marks separated by commas">
+            <button id="addBtn">Add Student</button>
+        </div>
+
+        <h2>Student Averages</h2>
+        <table id="studentTable">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Marks</th>
+                    <th>Average</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Students will be added here dynamically -->
+            </tbody>
+        </table>
+
+        <h2 id="topScorer"></h2>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
