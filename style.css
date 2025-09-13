@@ -1,0 +1,84 @@
+/* Reset default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Dark background */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 600px;
+  background: #242323; 
+}
+
+/* Calculator box */
+.calculator {
+  width: 320px;
+  background: #1e1e1e;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+}
+
+/* Display screen */
+#display {
+  width: 100%;
+  height: 60px;
+  margin-bottom: 15px;
+  font-size: 22px;
+  text-align: right;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #2c2c2c;
+  color: #fff;
+  box-shadow: inset 2px 2px 6px #111, inset -2px -2px 6px #333;
+}
+
+/* Buttons grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+/* Buttons style with gradient */
+button {
+  padding: 20px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  background: linear-gradient(145deg, #3a3a3a, #222);
+  box-shadow: 3px 3px 6px #111, -3px -3px 6px #333;
+  transition: all 0.2s ease;
+}
+
+/* Hover effect */
+button:hover {
+  background: linear-gradient(145deg, #444, #2a2a2a);
+}
+
+/* Pressed effect */
+button:active {
+  transform: scale(0.95);
+  box-shadow: inset 2px 2px 5px #111, inset -2px -2px 5px #333;
+}
+
+/* Special buttons */
+button:nth-child(4n) { /* Operators */
+  background: linear-gradient(145deg, #ff9800, #e65100);
+}
+
+button:nth-child(14) { /* Clear button */
+  background: linear-gradient(145deg, #e53935, #b71c1c);
+}
+
+button:nth-child(15) { /* Equal button */
+  background: linear-gradient(145deg, #1e88e5, #0d47a1);
+}
